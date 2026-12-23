@@ -1,0 +1,9 @@
+flask
+google-genai
+python-dotenv
+pymupdf
+pymupdf4llm
+python-docx
+chromadb
+langchain-text-splitters
+sentence-transformers
